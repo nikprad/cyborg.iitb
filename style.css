@@ -1,0 +1,152 @@
+:root {
+    --bg-color: #0a0b10;
+    --neon-cyan: #00f0ff;
+    --neon-pink: #ff0055;
+    --text-white: #e2e8f0;
+    --text-muted: #4a5568;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-white);
+    font-family: 'Roboto Mono', monospace;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* CRT Scanline Effect */
+.scanlines {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+    background-size: 100% 4px, 6px 100%;
+    z-index: 999;
+    pointer-events: none;
+}
+
+/* Header Styles */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 5%;
+    border-bottom: 1px solid rgba(0, 240, 255, 0.1);
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: bold;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--neon-cyan);
+    font-size: 0.9rem;
+}
+
+nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    margin-right: 2rem;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--neon-cyan);
+}
+
+/* Buttons */
+button {
+    font-family: 'Orbitron', sans-serif;
+    padding: 0.8rem 1.8rem;
+    cursor: pointer;
+    background: transparent;
+    border: 1px solid var(--neon-cyan);
+    color: var(--neon-cyan);
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: var(--neon-cyan);
+    color: var(--bg-color);
+    font-weight: bold;
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
+}
+
+.btn-primary:hover {
+    background: transparent;
+    color: var(--neon-cyan);
+    box-shadow: 0 0 25px rgba(0, 240, 255, 0.7);
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10% 5%;
+    min-height: 80vh;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.status-tag {
+    color: var(--neon-pink);
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+    letter-spacing: 3px;
+}
+
+h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+
+.glitch-text {
+    color: transparent;
+    -webkit-text-stroke: 1px var(--neon-cyan);
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+}
+
+p {
+    color: #a0aec0;
+    line-height: 1.6;
+    margin-bottom: 2.5rem;
+}
+
+.cta-group button {
+    margin-right: 1rem;
+}
+
+/* Decorative HUD */
+.hud-display {
+    border: 1px solid rgba(0, 240, 255, 0.2);
+    padding: 2rem;
+    position: relative;
+    border-radius: 4px;
+}
+
+.hud-circle {
+    width: 150px;
+    height: 150px;
+    border: 2px dashed var(--neon-pink);
+    border-radius: 50%;
+    animation: rotate 10s linear infinite;
+    margin: 0 auto 1.5rem auto;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}

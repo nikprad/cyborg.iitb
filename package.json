@@ -1,0 +1,16 @@
+{
+  "name": "cyborg-evolution",
+  "version": "1.0.0",
+  "description": "Next-generation biomechanical integration interfaces",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server",
+    "dev": "live-server"
+  },
+  "keywords": ["cyborg", "evolution", "web"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
